@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  font-family: 'Press Start 2P', cursive;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.container {
+  background-color: #ffffff;
+  border: 4px solid #1e3a8a;
+  padding: 20px;
+  width: 400px;
+  box-shadow: 8px 8px 0px #1e3a8a;
+}
+
+h1 {
+  font-size: 20px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  font-family: 'Press Start 2P', cursive;
+  background-color: #f8fafc;
+  color: #1e3a8a;
+  border: 2px solid #1e3a8a;
+  padding: 10px;
+  font-size: 12px;
+}
+
+button {
+  font-family: 'Press Start 2P', cursive;
+  background-color: #86efac;
+  color: #1e3a8a;
+  border: 2px solid #1e3a8a;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  box-shadow: 4px 4px 0px #1e3a8a;
+}
+button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px #1e3a8a;
+}
+
+.delete-btn {
+  background-color: #fbcfe8;
+  margin-left: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #ffffff;
+  border: 2px solid #1e3a8a;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  box-shadow: 4px 4px 0px #1e3a8a;
+  animation: slideIn 0.3s ease-out; 
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+  border-color: #c084fc;
+}
+
+button:hover {
+  background-color: #6ee7b7;
+  box-shadow: 2px 2px 0px #1e3a8a;
+  transform: translate(2px, 2px);
+}
+
+.delete-btn:hover {
+  background-color: #f9a8d4;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.check-btn {
+  background-color: #ffffff;
+  color: #1e3a8a;
+  border: 2px solid #1e3a8a;
+  padding: 5px;
+  cursor: pointer;
+  font-size: 10px;
+  min-width: 30px;
+  box-shadow: 2px 2px 0px #1e3a8a;
+}
+
+.check-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #1e3a8a;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.completed {
+  border-color: #86efac;
+}
